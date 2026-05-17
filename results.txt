@@ -1,0 +1,58 @@
+FASHION-MNIST MLP PROJECT RESULTS
+
+========================================
+FIRST EXPERIMENT
+========================================
+
+Activation Function : ReLU
+Optimizer           : Adam
+Epochs              : 15
+Batch Size          : 32
+
+Test Accuracy       : 89%
+Test Loss           : 0.30
+
+
+========================================
+SECOND EXPERIMENT
+========================================
+
+Activation Function : Sigmoid
+Optimizer           : Adam
+Epochs              : 15
+Batch Size          : 32
+
+Test Accuracy       : 84%
+Test Loss           : 0.45
+
+
+========================================
+COMPARISON
+========================================
+
+Experiment 1 achieved higher accuracy and lower loss
+compared to Experiment 2.
+
+ReLU activation function performed better than Sigmoid
+for Fashion-MNIST classification using MLP.
+
+
+========================================
+PROJECT SUMMARY
+========================================
+
+Dataset Used        : Fashion-MNIST
+Model Type          : Multilayer Perceptron (MLP)
+Framework           : TensorFlow / Keras
+
+Techniques Used:
+- Normalization
+- One Hot Encoding
+- Dropout
+- ReLU
+- Sigmoid
+- Softmax
+
+Visualization Included:
+- Loss Curve
+- Accuracy Curve
